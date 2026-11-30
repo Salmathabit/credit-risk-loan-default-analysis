@@ -1,0 +1,9 @@
+step,rows_affected
+Removed duplicate applications,125
+Standardized education text,all rows
+"Impossible ages set to missing, imputed with median",15
+Gender 'XNA' relabeled Unknown,250
+Sentinel employment value 365243 -> missing (pensioners),4746
+Missing income imputed (median by income type + education),200
+Extreme income outliers capped,24
+Missing credit score kept and flagged as 'Missing' band,3000

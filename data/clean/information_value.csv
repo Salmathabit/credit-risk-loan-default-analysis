@@ -1,0 +1,17 @@
+indicator,information_value,strength
+Credit score,0.172,Medium
+Debt-to-income,0.154,Medium
+Previous refusals,0.131,Medium
+Worst bureau overdue,0.123,Medium
+Loan-to-income,0.12,Medium
+Age,0.107,Medium
+Employment years,0.096,Weak
+Income type,0.082,Weak
+Education,0.061,Weak
+Own realty,0.003,Useless
+Bureau active loans,0.003,Useless
+Annual income,0.002,Useless
+Contract type,0.002,Useless
+Bureau debt,0.002,Useless
+Region,0.001,Useless
+Gender,0.001,Useless
